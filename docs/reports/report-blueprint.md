@@ -2,13 +2,13 @@
 
 | Item | Content |
 |------|---------|
-| Name |  |
-| Meeting Date | YYYY/MM/DD |
-| Previous Meeting Date | YYYY/MM/DD |
+| Name | Tom Morschheuser |
+| Meeting Date | 2026/11/30 |
+| Previous Meeting Date | 2026/11/16 |
 
-## Results of previous Meeting
+## Tasks from previous Meeting
 
-| Topic | Description | Meeting Items |
+| Topic | Description | Status |
 | :----- | :----------- | :----------------: |
 
 

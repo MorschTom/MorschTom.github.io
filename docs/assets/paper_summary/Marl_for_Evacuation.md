@@ -58,7 +58,9 @@ RL-Agents are trained by a set of experiences defined by:
 * Agent groups managed by RL-Agent: \(c \in C\)
 * Observation space: \(O = E \times \{0, 1\}^{|E|} \times \mathbb{R}_+\)
 * local Observation of each agent: \(\omega^{i,t} = (e^{i,t}_{current}, v^{i,t}_{next}, f^{i,t}_{current}) \in {O}\).
-    * \(e\) = current edge, \(v\) = next set of nodes, \(f\) = current congestion level
+    * \(e^{i,t}_{current} \in E\) = current edge of the agent
+    * \(v^{i,t}_{next} \in \{0,1\}^{|E|}\) = vector of next connected edges
+    * \(f^{i,t}_{current} \in \mathbb{R}_+ \) = vector of traffic density on current edge
 * Action space: \(A \subset \{0, 1\}^{|E|}\)
     * action \(a^{i,t} \in A\) represents the next chosen edge
 * Reward function: \(R : O \times A \mapsto \mathbb{R} \)
@@ -70,3 +72,11 @@ Agents are guided by two machine learning models
 
 * Transformer Model for Information Sharing
 * Q-Learning Agent for Routing decisions
+
+## Connection to my Research
+
+- Application of MARL to SUMO
+    - Lessons from here can be applied to sandbox
+- Also possible to use this as a first blueprint for sandbox environment
+- Only useful as a guideline, only focus on simple fastest path problem
+- For my research, addition of goal chaining
