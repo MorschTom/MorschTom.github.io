@@ -1,17 +1,17 @@
-# 2026-11-30_Meeting-Report
+# 2026-12-02_Meeting-Report
 
 | Item | Content |
 |------|---------|
 | Name | Tom Morschheuser |
-| Meeting Date | YYYY/MM/DD |
-| Previous Meeting Date | YYYY/MM/DD |
+| Meeting Date | 2026/12/02 |
+| Previous Meeting Date | 2026/11/16 |
 
 ## Tasks from previous Meeting
 
 | Topic | Description | Status |
 | :----- | :----------- | :----------------: |
 | Sandbox | Define a schematic for the Sandbox environment | in progress |
-| Research | Specify the Wording for the research background and objective |   |
+| Research | Specify the Wording for the research background and objective | Done  |
 | Research | build a "library" for papers and summarize the objective, system states and methodologies | Done |
 
 ## Done
